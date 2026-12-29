@@ -31,7 +31,7 @@
 <meta name="theme-color" content="#17181a">
 <link rel="preload" href="r1-kanit-600.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="r1-figtree.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="modulepreload" href="r2-main.js"><link rel="modulepreload" href="r2-plant.js"><link rel="modulepreload" href="r2-shaders.js"><link rel="modulepreload" href="r2-motion.js"><link rel="modulepreload" href="r2-walk.js"><link rel="modulepreload" href="r2-gl.js"><link rel="modulepreload" href="r2-humanoid.js"><link rel="modulepreload" href="r2-nav.js"><link rel="modulepreload" href="r2-hud.js"><link rel="modulepreload" href="r2-sound.js"><link rel="modulepreload" href="r2-gyro.js"><link rel="modulepreload" href="r2-pace.js">
+<link rel="modulepreload" href="r3-main.js"><link rel="modulepreload" href="r3-plant.js"><link rel="modulepreload" href="r3-shaders.js"><link rel="modulepreload" href="r3-motion.js"><link rel="modulepreload" href="r3-walk.js"><link rel="modulepreload" href="r3-gl.js"><link rel="modulepreload" href="r3-humanoid.js"><link rel="modulepreload" href="r3-nav.js"><link rel="modulepreload" href="r3-hud.js"><link rel="modulepreload" href="r3-sound.js"><link rel="modulepreload" href="r3-gyro.js"><link rel="modulepreload" href="r3-pace.js">
 <style>
 @font-face { font-family: Kanit; src: url(r1-kanit-400.woff2) format("woff2"); font-weight: 400; font-display: swap; }
 @font-face { font-family: Kanit; src: url(r1-kanit-500.woff2) format("woff2"); font-weight: 500; font-display: swap; }
@@ -77,7 +77,7 @@ button { font: inherit; color: inherit; background: none; border: 0; padding: 0;
 </head>
 <body>
 <canvas id="gl" tabindex="0" aria-label="Kreate plant in 3D. Use W A S D or the arrow keys to walk, drag to look around."></canvas>
-<picture><source media="(max-aspect-ratio: 4/5)" srcset="r2-tex-cover-upright.jpg"><img id="cover" src="r2-tex-cover.jpg" srcset="r2-tex-cover.jpg 2464w, r2-tex-cover-large.jpg 3840w" sizes="max(100vw, 220vh)" alt="" fetchpriority="high" onload="document.getElementById('start').classList.remove('solid')" onerror="this.remove()"></picture>
+<picture><source media="(max-aspect-ratio: 4/5)" srcset="r3-tex-cover-upright.jpg"><img id="cover" src="r3-tex-cover.jpg" srcset="r3-tex-cover.jpg 2464w, r3-tex-cover-large.jpg 3840w" sizes="max(100vw, 220vh)" alt="" fetchpriority="high" onload="document.getElementById('start').classList.remove('solid')" onerror="this.remove()"></picture>
 <div id="veil"></div>
 <div id="tags" aria-hidden="true"></div>
 <div id="hud">
@@ -107,6 +107,6 @@ button { font: inherit; color: inherit; background: none; border: 0; padding: 0;
   <p id="sub">Georgetown, Texas, in real time. Twenty-eight presses molding HDX totes and lids, 14 docks, and robots making the rounds.</p>
   <div id="go"><div id="load" role="progressbar" aria-label="Loading"><div><i></i></div><span>Loading the plant</span></div><button class="btn fill" id="bWalk" hidden>Walk the floor</button><button class="btn open" id="bTour" hidden>Take the tour</button><button class="btn open" id="bVR" hidden>Enter VR</button></div>
 </div>
-<script type="module" src="r2-main.js" onerror="try{var n=+sessionStorage.getItem('kr-try')||0;if(n<3){sessionStorage.setItem('kr-try',n+1);setTimeout(function(){location.reload()},900*(n+1))}else document.querySelector('#load span').textContent='The plant did not load. Check the connection and reload the page.'}catch(e){}"></script>
+<script type="module" src="r3-main.js" onerror="try{var n=+sessionStorage.getItem('kr-try')||0;if(n<3){sessionStorage.setItem('kr-try',n+1);setTimeout(function(){location.reload()},900*(n+1))}else document.querySelector('#load span').textContent='The plant did not load. Check the connection and reload the page.'}catch(e){}"></script>
 </body>
 </html>
